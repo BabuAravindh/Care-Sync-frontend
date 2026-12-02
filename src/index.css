@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/*
+  CareSync design tokens, taken from Documentation/{Users,doctors,admin} pages
+  (the "warm minimalist" CareSync design system shared by every mockup screen).
+*/
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-serif: "Newsreader", serif;
+
+  --color-canvas: #f6fbf5;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f0f5f0;
+  --color-surface-container: #ebefea;
+  --color-surface-container-high: #e5e9e4;
+  --color-border: #e6e1d6;
+  --color-border-strong: #c1c8c2;
+
+  --color-text: #181d1a;
+  --color-text-muted: #414844;
+
+  --color-brand: #1b4332;
+  --color-brand-dark: #012d1d;
+  --color-brand-light: #2c694e;
+  --color-brand-tint: #c1ecd4;
+
+  --color-danger: #ba1a1a;
+  --color-danger-dark: #93000a;
+  --color-danger-bg: #ffdad6;
+
+  --radius-xl: 0.75rem;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-canvas);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.btn,
+.btn-primary,
+.btn-danger,
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium transition-all cursor-pointer disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-primary {
+  @apply bg-brand text-white shadow-sm hover:bg-brand-dark hover:shadow-md;
+}
+
+.btn-danger {
+  @apply bg-danger text-white shadow-sm hover:bg-danger-dark;
+}
+
+.btn-secondary {
+  @apply bg-surface text-text border border-border hover:bg-surface-muted;
+}
+
+.input {
+  @apply w-full rounded-xl border border-border bg-canvas px-4 py-2.5 text-sm text-text transition-all placeholder:text-text-muted/70 focus:bg-surface focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/15 disabled:bg-surface-muted;
+}
+
+.card {
+  @apply rounded-2xl border border-border bg-surface p-6 shadow-[0_12px_36px_rgba(27,67,50,0.06),0_2px_8px_rgba(24,29,26,0.03)];
+}
+
+.table-wrap {
+  @apply overflow-x-auto;
+}
