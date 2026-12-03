@@ -6,7 +6,7 @@ import { useAuth } from '../../context/AuthContext';
 import { homeFor } from '../../routes/ProtectedRoute';
 
 const ALLOWED_TYPES = ['application/pdf', 'image/jpeg', 'image/png'];
-const MAX_MB = 5;
+const MAX_MB = 4;
 const SPECIALIZATIONS = ['Cardiology', 'Dermatology', 'Pediatrics', 'General Medicine', 'Neurology', 'Orthopedics'];
 
 export default function RegisterDoctorPage() {
@@ -353,7 +353,7 @@ export default function RegisterDoctorPage() {
                     </div>
                     <p className="text-base font-semibold text-text">Click to browse or drop certificate here</p>
                     <p className="mt-1 text-sm text-text-muted">
-                      Accepted formats: <span className="font-semibold text-brand-light">.PDF, .JPG, .PNG</span> (Maximum file size: 5 MB)
+                      Accepted formats: <span className="font-semibold text-brand-light">.PDF, .JPG, .PNG</span> (Maximum file size: 4 MB)
                     </p>
                     <div className="mt-4 rounded-full bg-surface px-4 py-1 text-xs font-medium text-brand shadow-sm">
                       Select Verification Document
